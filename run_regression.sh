@@ -29,6 +29,7 @@ TESTS=(
     jalr_verify_tb
     illegal_instruction_tb
     riscv_shift_tb
+    riscv_slt_tb
 )
 
 PASS=0
@@ -42,13 +43,14 @@ for TB in "${TESTS[@]}"; do
     SIM_LOG="sim/logs/${TB}.log"
     VVP_FILE="sim/${TB}.vvp"
 
-    # Remove any old simulation executable to avoid stale results.
+    # Remove any old simulation executable.
     rm -f "$VVP_FILE"
 
-    # Compile and save compiler output.
+    # Compile the testbench.
     if ! iverilog -g2012 -s "$TB" \
         -o "$VVP_FILE" \
-        "${RTL[@]}" "tb/${TB}.sv" >"$COMPILE_LOG" 2>&1; then
+        "${RTL[@]}" "tb/${TB}.sv" \
+        >"$COMPILE_LOG" 2>&1; then
 
         cat "$COMPILE_LOG"
         echo "RESULT: COMPILE FAILED"
@@ -56,7 +58,7 @@ for TB in "${TESTS[@]}"; do
         continue
     fi
 
-    # Run only after successful compilation.
+    # Run the simulation.
     if ! vvp "$VVP_FILE" >"$SIM_LOG" 2>&1; then
         cat "$SIM_LOG"
         echo "RESULT: SIMULATION FAILED"
@@ -64,20 +66,19 @@ for TB in "${TESTS[@]}"; do
         continue
     fi
 
-    # Display the actual output from this run.
+    # Display this run's actual output.
     cat "$SIM_LOG"
 
-    # Detect explicit failure messages.
-# Detect explicit failure messages.
-    # Detect fatal simulator errors or a nonzero test failure count.
+    # Detect explicit failures and fatal errors.
     if grep -qiE '(^|[^[:alnum:]_])FATAL([^[:alnum:]_]|$)' "$SIM_LOG" ||
-       grep -qiE '[1-9][0-9]* failed' "$SIM_LOG"; then
+       grep -qiE 'Failed:[[:space:]]*[1-9][0-9]*|[1-9][0-9]* failed' "$SIM_LOG"; then
+
         echo "RESULT: TEST FAILURE DETECTED"
-        grep -niE 'FATAL|[1-9][0-9]* failed' "$SIM_LOG" || true
         FAIL=$((FAIL + 1))
         continue
     fi
-    # Require a success marker specific to each testbench.
+
+    # Select the expected success marker.
     case "$TB" in
         alu_tb)
             MARKER="ALL ALU TESTS PASSED"
@@ -118,13 +119,23 @@ for TB in "${TESTS[@]}"; do
         riscv_shift_tb)
             MARKER="SHIFT TESTS PASSED"
             ;;
+        riscv_slt_tb)
+            MARKER="SLT/SLTU TESTS PASSED"
+            ;;
+        *)
+            echo "RESULT: NO SUCCESS MARKER CONFIGURED"
+            FAIL=$((FAIL + 1))
+            continue
+            ;;
     esac
 
+    # Count a test as passed only when its marker exists.
     if grep -Fq "$MARKER" "$SIM_LOG"; then
         echo "RESULT: PASS"
         PASS=$((PASS + 1))
     else
         echo "RESULT: PASS MARKER MISSING"
+        echo "Expected marker: $MARKER"
         FAIL=$((FAIL + 1))
     fi
 done
