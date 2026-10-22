@@ -28,6 +28,7 @@ TESTS=(
     riscv_branch_tb
     jalr_verify_tb
     illegal_instruction_tb
+    riscv_shift_tb
 )
 
 PASS=0
@@ -113,6 +114,9 @@ for TB in "${TESTS[@]}"; do
             ;;
         illegal_instruction_tb)
             MARKER="ILLEGAL INSTRUCTION TEST PASSED"
+            ;;
+        riscv_shift_tb)
+            MARKER="SHIFT TESTS PASSED"
             ;;
     esac
 
