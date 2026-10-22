@@ -30,6 +30,7 @@ TESTS=(
     illegal_instruction_tb
     riscv_shift_tb
     riscv_slt_tb
+riscv_logic_imm_tb
 )
 
 PASS=0
@@ -122,6 +123,7 @@ for TB in "${TESTS[@]}"; do
         riscv_slt_tb)
             MARKER="SLT/SLTU TESTS PASSED"
             ;;
+        riscv_logic_imm_tb) MARKER="LOGIC IMMEDIATE TESTS PASSED" ;;
         *)
             echo "RESULT: NO SUCCESS MARKER CONFIGURED"
             FAIL=$((FAIL + 1))
