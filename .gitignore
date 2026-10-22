@@ -1,0 +1,12 @@
+# Simulation outputs
+sim/*.vvp
+sim/*.vcd
+sim/*.fst
+
+# Temporary regression logs
+regression_debug.log
+regression_debug_new.log
+
+# Editor and operating system files
+*~
+.DS_Store

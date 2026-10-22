@@ -1,0 +1,43 @@
+`timescale 1ns/1ps
+module data_memory(
+    input logic clk, reset,
+    input logic mem_read, mem_write,
+    input logic [2:0] funct3,
+    input logic [31:0] address, write_data,
+    output logic [31:0] read_data
+);
+    logic [7:0] bytes [0:1023];
+    integer i;
+    logic [31:0] aligned_word;
+    always_ff @(posedge clk) begin
+        if (reset) begin
+            for (i=0;i<1024;i=i+1) bytes[i] <= 8'd0;
+        end else if (mem_write && address < 1024) begin
+            case (funct3)
+                3'b000: bytes[address] <= write_data[7:0];
+                3'b001: begin bytes[address] <= write_data[7:0]; if (address+1<1024) bytes[address+1] <= write_data[15:8]; end
+                3'b010: begin
+                    bytes[address] <= write_data[7:0];
+                    if (address+1<1024) bytes[address+1] <= write_data[15:8];
+                    if (address+2<1024) bytes[address+2] <= write_data[23:16];
+                    if (address+3<1024) bytes[address+3] <= write_data[31:24];
+                end
+                default: ;
+            endcase
+        end
+    end
+    always_comb begin
+        aligned_word = {bytes[(address+3)&10'h3ff], bytes[(address+2)&10'h3ff], bytes[(address+1)&10'h3ff], bytes[address&10'h3ff]};
+        read_data = 32'd0;
+        if (mem_read && address < 1024) begin
+            case (funct3)
+                3'b000: read_data = {{24{bytes[address][7]}},bytes[address]};
+                3'b001: read_data = {{16{bytes[address+1][7]}},bytes[address+1],bytes[address]};
+                3'b010: read_data = aligned_word;
+                3'b100: read_data = {24'd0,bytes[address]};
+                3'b101: read_data = {16'd0,bytes[address+1],bytes[address]};
+                default: read_data = 32'd0;
+            endcase
+        end
+    end
+endmodule
