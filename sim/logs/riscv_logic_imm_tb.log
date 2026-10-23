@@ -1,0 +1,18 @@
+
+======================================
+ RISC-V ANDI / ORI / XORI TESTS
+======================================
+PASS: ANDI: 240 & 204 | x3 = 000000c0
+PASS: ANDI: immediate zero | x4 = 00000000
+PASS: ORI: 240 | 204 | x5 = 000000fc
+PASS: ORI: immediate zero | x6 = 000000f0
+PASS: XORI: 240 ^ 204 | x7 = 0000003c
+PASS: XORI: immediate zero | x8 = 000000f0
+PASS: ANDI: immediate -1 | x9 = 000000f0
+PASS: ORI: immediate -1 | x10 = ffffffff
+PASS: XORI: immediate -1 | x11 = ffffff0f
+--------------------------------------
+Passed: 9
+Failed: 0
+======================================
+LOGIC IMMEDIATE TESTS PASSED

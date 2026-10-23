@@ -1,0 +1,4 @@
+tb/risc_u_imm_tb.sv: No such file or directory
+error: Unable to find the root module "risc_u_imm_tb" in the Verilog source.
+     : Perhaps ``-s risc_u_imm_tb'' is incorrect?
+1 error(s) during elaboration.

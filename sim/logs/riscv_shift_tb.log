@@ -1,0 +1,20 @@
+
+======================================
+ RISC-V SHIFT INSTRUCTION TESTS
+======================================
+PASS: SLLI shift by 2 | x4 = 00000014
+PASS: SLLI shift by 0 | x5 = 00000005
+PASS: SLLI shift by 31 | x6 = 80000000
+PASS: SRLI shift by 2 | x7 = 00000004
+PASS: SRLI shift by 0 | x8 = 00000010
+PASS: SRLI shift by 31 | x9 = 00000000
+PASS: SRAI negative value by 2 | x10 = fffffffc
+PASS: SRAI shift by 0 | x11 = fffffff0
+PASS: SRAI negative value by 31 | x12 = ffffffff
+PASS: SRLI negative operand | x13 = 3ffffffc
+PASS: SRAI negative operand | x14 = fffffffc
+--------------------------------------
+Passed: 11
+Failed: 0
+======================================
+SHIFT TESTS PASSED

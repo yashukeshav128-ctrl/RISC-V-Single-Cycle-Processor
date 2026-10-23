@@ -1,0 +1,11 @@
+Starting Instruction Memory Tests
+PASS: ADD at address 0
+PASS: SUB at address 4
+PASS: ADDI at address 8
+PASS: AND at address 12
+PASS: Uninitialized location returns NOP
+PASS: Unaligned address returns NOP
+PASS: Out-of-range address returns NOP
+-----------------------------------
+INSTRUCTION MEMORY SUMMARY: 7 passed, 0 failed
+ALL INSTRUCTION MEMORY TESTS PASSED

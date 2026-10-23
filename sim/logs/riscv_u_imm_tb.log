@@ -1,0 +1,15 @@
+
+======================================
+ RISC-V LUI / AUIPC TESTS
+======================================
+PASS: LUI: upper immediate | x5 = 12345000
+PASS: LUI: small immediate | x6 = 00001000
+PASS: LUI: all upper bits set | x7 = fffff000
+PASS: AUIPC: PC + upper immediate | x8 = 1234500c
+PASS: AUIPC: zero immediate | x9 = 00000010
+PASS: LUI: negative-looking upper pattern | x10 = fffff000
+--------------------------------------
+Passed: 6
+Failed: 0
+======================================
+LUI/AUIPC TESTS PASSED

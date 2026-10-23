@@ -1,0 +1,12 @@
+PASS: PC points to valid ADDI
+PASS: Valid ADDI is not flagged as illegal
+PASS: Setup: x1 equals 5
+PASS: PC points to unsupported instruction
+PASS: Unsupported opcode is flagged as illegal
+PASS: Invalid instruction does not modify x1
+PASS: PC advances past unsupported instruction
+PASS: CPU executes valid instruction after invalid one
+PASS: Following valid instruction is not flagged illegal
+----------------------------------------
+ILLEGAL INSTRUCTION SUMMARY: 9 passed, 0 failed
+ILLEGAL INSTRUCTION TEST PASSED

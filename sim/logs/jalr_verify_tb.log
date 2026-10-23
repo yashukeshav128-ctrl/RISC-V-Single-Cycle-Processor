@@ -1,0 +1,8 @@
+PASS: Setup: x1 contains target address 13
+PASS: JALR clears bit 0 and jumps to address 12
+PASS: JALR writes return address PC+4 to x2
+PASS: Target instruction executes
+PASS: Valid target instruction is not marked illegal
+----------------------------------------
+JALR TEST SUMMARY: 5 passed, 0 failed
+JALR VERIFICATION PASSED

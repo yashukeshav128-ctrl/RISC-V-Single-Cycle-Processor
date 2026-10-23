@@ -1,0 +1,14 @@
+======================================
+ Starting Immediate Generator Tests
+======================================
+ADDI immediate = 5
+Negative immediate = -1
+SW immediate = 8
+BEQ immediate = 8
+SLLI shift amount = 3
+SRLI shift amount = 4
+SRAI shift amount = 2
+======================================
+ IMMEDIATE GENERATOR TESTS PASSED
+ Total tests: 7
+======================================

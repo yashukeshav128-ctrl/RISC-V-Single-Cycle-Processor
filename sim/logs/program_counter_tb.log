@@ -1,0 +1,8 @@
+Starting Program Counter Tests
+PASS: Reset PC = 0x00000000
+PASS: PC updated to 0x00000004
+PASS: PC updated to 0x00000008
+PASS: PC updated to branch target 0x00000020
+-----------------------------------
+PC SUMMARY: 4 passed, 0 failed
+ALL PROGRAM COUNTER TESTS PASSED

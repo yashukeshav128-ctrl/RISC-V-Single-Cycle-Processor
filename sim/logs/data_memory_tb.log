@@ -1,0 +1,17 @@
+======================================
+Starting Data Memory Verification
+======================================
+PASS: LB sign extension | address=00000080 data=ffffffab
+PASS: LBU zero extension | address=00000080 data=000000ab
+PASS: LH sign extension | address=00000084 data=ffff80ab
+PASS: LHU zero extension | address=00000084 data=000080ab
+PASS: LW word read | address=00000088 data=12345678
+PASS: Byte 0 | address=00000088 data=00000078
+PASS: Byte 1 | address=00000089 data=00000056
+PASS: Byte 2 | address=0000008a data=00000034
+PASS: Byte 3 | address=0000008b data=00000012
+PASS: Read disabled
+PASS: Last valid byte | address=000003ff data=0000005a
+======================================
+ALL DATA MEMORY TESTS PASSED
+======================================

@@ -1,0 +1,15 @@
+
+======================================
+ RISC-V SLT / SLTU TESTS
+======================================
+PASS: SLT: -1 < 3 | x4 = 00000001
+PASS: SLT: 5 < -1 | x5 = 00000000
+PASS: SLT: equal operands | x6 = 00000000
+PASS: SLTU: 0xFFFFFFFF < 3 | x7 = 00000000
+PASS: SLTU: 5 < 0xFFFFFFFF | x8 = 00000001
+PASS: SLTU: equal operands | x9 = 00000000
+--------------------------------------
+Passed: 6
+Failed: 0
+======================================
+SLT/SLTU TESTS PASSED

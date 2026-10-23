@@ -1,0 +1,7 @@
+PASS: ADD instruction decoded correctly
+PASS: SUB instruction decoded correctly
+PASS: ADDI instruction decoded correctly
+PASS: Unsupported instruction marked invalid
+-----------------------------------
+DECODER SUMMARY: 4 passed, 0 failed
+ALL INSTRUCTION DECODER TESTS PASSED

@@ -1,0 +1,9 @@
+PASS: Read x1 = 10
+PASS: Read x2 = 20
+PASS: x0 always reads zero
+PASS: Writing x0 does not change x0
+PASS: Reset clears x1
+PASS: Reset clears x2
+--------------------------------
+REGISTER FILE SUMMARY: 6 passed, 0 failed
+ALL REGISTER FILE TESTS PASSED

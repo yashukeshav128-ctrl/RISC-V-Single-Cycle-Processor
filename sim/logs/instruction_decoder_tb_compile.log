@@ -1,0 +1,6 @@
+rtl/instruction_decoder.sv:10: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+rtl/instruction_decoder.sv:10: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+rtl/instruction_decoder.sv:10: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+rtl/instruction_decoder.sv:10: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+rtl/instruction_decoder.sv:10: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+rtl/instruction_decoder.sv:10: sorry: constant selects in always_* processes are not currently supported (all bits will be included).

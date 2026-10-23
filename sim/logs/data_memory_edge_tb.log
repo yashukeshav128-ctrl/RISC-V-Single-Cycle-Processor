@@ -1,0 +1,9 @@
+PASS: Overlapping SB preserves other bytes expected=1234aa78 actual=1234aa78
+PASS: LHU at address 1022 expected=0000beef actual=0000beef
+PASS: LW at address 1020 expected=89abcdef actual=89abcdef
+PASS: Out-of-range LBU expected=00000000 actual=00000000
+PASS: Invalid SW preserves final valid word expected=89abcdef actual=89abcdef
+PASS: Invalid SH preserves final valid word expected=89abcdef actual=89abcdef
+----------------------------------------
+DATA MEMORY EDGE SUMMARY: 6 passed, 0 failed
+DATA MEMORY EDGE TESTS PASSED

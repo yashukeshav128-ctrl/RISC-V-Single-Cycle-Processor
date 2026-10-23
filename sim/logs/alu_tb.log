@@ -1,0 +1,16 @@
+================================
+ALU TESTS
+================================
+PASS: ADD | result = 0000001e
+PASS: SUB | result = 0000000a
+PASS: AND | result = 00000008
+PASS: OR | result = 0000000e
+PASS: XOR | result = 00000006
+PASS: SLL | result = 0000000c
+PASS: SRL | result = 00000004
+PASS: SRA | result = fffffffc
+PASS: SLT signed (-1 < 1) | result = 00000001
+PASS: SLTU unsigned | result = 00000000
+--------------------------------
+ALU SUMMARY: 10 passed, 0 failed
+ALL ALU TESTS PASSED
