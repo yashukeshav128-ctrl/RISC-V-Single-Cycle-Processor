@@ -1,0 +1,22 @@
+# Verilator generated files
+obj_dir/
+obj_cpu_uvm/
+**/obj_dir/
+**/obj_cpu_uvm/
+
+# Compiled files
+*.o
+*.a
+*.so
+*.gch
+*.vvp
+*.out
+
+# Simulation outputs
+*.vcd
+*.fst
+*.log
+
+# Temporary files
+*.tmp
+*.bak
