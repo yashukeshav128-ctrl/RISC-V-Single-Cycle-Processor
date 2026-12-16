@@ -1,0 +1,212 @@
+/home/yashwanth/riscv_uvm_project/sram_experiment/rtl/sram_data_memory_controller.sv:135: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/yashwanth/riscv_uvm_project/sram_experiment/rtl/sram_data_memory_controller.sv:147: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/yashwanth/riscv_uvm_project/sram_experiment/rtl/sram_data_memory_controller.sv:194: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/yashwanth/riscv_uvm_project/sram_experiment/rtl/sram_data_memory_controller.sv:194: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/yashwanth/riscv_uvm_project/sram_experiment/rtl/sram_data_memory_controller.sv:194: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/yashwanth/riscv_uvm_project/sram_experiment/rtl/sram_data_memory_controller.sv:194: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+
+======================================
+ SRAM FUNCTIONAL COVERAGE TESTBENCH
+======================================
+
+DIRECTED TESTS
+STORE: address=0 width=1 data=000000ab
+PASS: Address=0 funct3=100 expected=000000ab actual=000000ab
+PASS: Address=0 funct3=000 expected=ffffffab actual=ffffffab
+STORE: address=1023 width=1 data=000000cd
+PASS: Address=1023 funct3=100 expected=000000cd actual=000000cd
+PASS: Address=1023 funct3=000 expected=ffffffcd actual=ffffffcd
+STORE: address=104 width=2 data=0000cdef
+PASS: Address=104 funct3=101 expected=0000cdef actual=0000cdef
+PASS: Address=104 funct3=001 expected=ffffcdef actual=ffffcdef
+STORE: address=105 width=2 data=0000abcd
+PASS: Address=105 funct3=101 expected=0000abcd actual=0000abcd
+PASS: Address=105 funct3=001 expected=ffffabcd actual=ffffabcd
+STORE: address=112 width=4 data=89abcdef
+PASS: Address=112 funct3=010 expected=89abcdef actual=89abcdef
+STORE: address=111 width=4 data=76543210
+PASS: Address=111 funct3=010 expected=76543210 actual=76543210
+STORE: address=512 width=1 data=000000ef
+PASS: Address=512 funct3=100 expected=000000ef actual=000000ef
+STORE: address=1020 width=4 data=aabbccdd
+PASS: Address=1020 funct3=010 expected=aabbccdd actual=aabbccdd
+
+RANDOMIZED TESTS
+STORE: address=457 width=1 data=92c55925
+PASS: Address=457 funct3=100 expected=00000025 actual=00000025
+PASS: Address=457 funct3=000 expected=00000025 actual=00000025
+STORE: address=711 width=4 data=e37e39c6
+PASS: Address=711 funct3=010 expected=e37e39c6 actual=e37e39c6
+STORE: address=637 width=1 data=cbe35f97
+PASS: Address=637 funct3=100 expected=00000097 actual=00000097
+PASS: Address=637 funct3=000 expected=ffffff97 actual=ffffff97
+STORE: address=145 width=2 data=2ea4a25d
+PASS: Address=145 funct3=101 expected=0000a25d actual=0000a25d
+PASS: Address=145 funct3=001 expected=ffffa25d actual=ffffa25d
+STORE: address=274 width=2 data=57d07eaf
+PASS: Address=274 funct3=101 expected=00007eaf actual=00007eaf
+PASS: Address=274 funct3=001 expected=00007eaf actual=00007eaf
+STORE: address=320 width=1 data=664f50cc
+PASS: Address=320 funct3=100 expected=000000cc actual=000000cc
+PASS: Address=320 funct3=000 expected=ffffffcc actual=ffffffcc
+STORE: address=208 width=1 data=42ac2a85
+PASS: Address=208 funct3=100 expected=00000085 actual=00000085
+PASS: Address=208 funct3=000 expected=ffffff85 actual=ffffff85
+STORE: address=231 width=4 data=49efa093
+PASS: Address=231 funct3=010 expected=49efa093 actual=49efa093
+STORE: address=800 width=4 data=ffd08bff
+PASS: Address=800 funct3=010 expected=ffd08bff actual=ffd08bff
+STORE: address=783 width=1 data=fa8b89f5
+PASS: Address=783 funct3=100 expected=000000f5 actual=000000f5
+PASS: Address=783 funct3=000 expected=fffffff5 actual=fffffff5
+STORE: address=192 width=4 data=3da7ee7b
+PASS: Address=192 funct3=010 expected=3da7ee7b actual=3da7ee7b
+STORE: address=658 width=1 data=d27b5fa4
+PASS: Address=658 funct3=100 expected=000000a4 actual=000000a4
+PASS: Address=658 funct3=000 expected=ffffffa4 actual=ffffffa4
+STORE: address=141 width=2 data=2d19165a
+PASS: Address=141 funct3=101 expected=0000165a actual=0000165a
+PASS: Address=141 funct3=001 expected=0000165a actual=0000165a
+STORE: address=375 width=4 data=7812ccf0
+PASS: Address=375 funct3=010 expected=7812ccf0 actual=7812ccf0
+STORE: address=720 width=4 data=e622a7cc
+PASS: Address=720 funct3=010 expected=e622a7cc actual=e622a7cc
+STORE: address=556 width=1 data=b1eca763
+PASS: Address=556 funct3=100 expected=00000063 actual=00000063
+PASS: Address=556 funct3=000 expected=00000063 actual=00000063
+STORE: address=109 width=2 data=22fd7e45
+PASS: Address=109 funct3=101 expected=00007e45 actual=00007e45
+PASS: Address=109 funct3=001 expected=00007e45 actual=00007e45
+STORE: address=301 width=1 data=6051cac0
+PASS: Address=301 funct3=100 expected=000000c0 actual=000000c0
+PASS: Address=301 funct3=000 expected=ffffffc0 actual=ffffffc0
+STORE: address=52 width=4 data=10de1221
+PASS: Address=52 funct3=010 expected=10de1221 actual=10de1221
+STORE: address=681 width=4 data=d9f305b3
+PASS: Address=681 funct3=010 expected=d9f305b3 actual=d9f305b3
+STORE: address=704 width=2 data=e12cddc2
+PASS: Address=704 funct3=101 expected=0000ddc2 actual=0000ddc2
+PASS: Address=704 funct3=001 expected=ffffddc2 actual=ffffddc2
+STORE: address=359 width=1 data=72edece5
+PASS: Address=359 funct3=100 expected=000000e5 actual=000000e5
+PASS: Address=359 funct3=000 expected=ffffffe5 actual=ffffffe5
+STORE: address=24 width=2 data=07cdac0f
+PASS: Address=24 funct3=101 expected=0000ac0f actual=0000ac0f
+PASS: Address=24 funct3=001 expected=ffffac0f actual=ffffac0f
+STORE: address=287 width=1 data=5bd4c4b7
+PASS: Address=287 funct3=100 expected=000000b7 actual=000000b7
+PASS: Address=287 funct3=000 expected=ffffffb7 actual=ffffffb7
+STORE: address=83 width=4 data=1ace0e35
+PASS: Address=83 funct3=010 expected=1ace0e35 actual=1ace0e35
+STORE: address=785 width=1 data=fb315ff6
+PASS: Address=785 funct3=100 expected=000000f6 actual=000000f6
+PASS: Address=785 funct3=000 expected=fffffff6 actual=fffffff6
+STORE: address=17 width=2 data=0592ae0b
+PASS: Address=17 funct3=101 expected=0000ae0b actual=0000ae0b
+PASS: Address=17 funct3=001 expected=ffffae0b actual=ffffae0b
+STORE: address=471 width=1 data=96baf52d
+PASS: Address=471 funct3=100 expected=0000002d actual=0000002d
+PASS: Address=471 funct3=000 expected=0000002d actual=0000002d
+STORE: address=116 width=1 data=255bb04a
+PASS: Address=116 funct3=100 expected=0000004a actual=0000004a
+PASS: Address=116 funct3=000 expected=0000004a actual=0000004a
+STORE: address=207 width=4 data=42370e84
+PASS: Address=207 funct3=010 expected=42370e84 actual=42370e84
+STORE: address=696 width=4 data=deb819bd
+PASS: Address=696 funct3=010 expected=deb819bd actual=deb819bd
+STORE: address=628 width=4 data=c8bd5f91
+PASS: Address=628 funct3=010 expected=c8bd5f91 actual=c8bd5f91
+STORE: address=585 width=1 data=bb401f76
+PASS: Address=585 funct3=100 expected=00000076 actual=00000076
+PASS: Address=585 funct3=000 expected=00000076 actual=00000076
+STORE: address=256 width=1 data=51d6a6a3
+PASS: Address=256 funct3=100 expected=000000a3 actual=000000a3
+PASS: Address=256 funct3=000 expected=ffffffa3 actual=ffffffa3
+STORE: address=64 width=1 data=14aea229
+PASS: Address=64 funct3=100 expected=00000029 actual=00000029
+PASS: Address=64 funct3=000 expected=00000029 actual=00000029
+STORE: address=45 width=1 data=0eae901d
+PASS: Address=45 funct3=100 expected=0000001d actual=0000001d
+PASS: Address=45 funct3=000 expected=0000001d actual=0000001d
+STORE: address=144 width=4 data=2e31745c
+PASS: Address=144 funct3=010 expected=2e31745c actual=2e31745c
+STORE: address=764 width=1 data=f45095e8
+PASS: Address=764 funct3=100 expected=000000e8 actual=000000e8
+PASS: Address=764 funct3=000 expected=ffffffe8 actual=ffffffe8
+STORE: address=245 width=2 data=4e88ca9d
+PASS: Address=245 funct3=101 expected=0000ca9d actual=0000ca9d
+PASS: Address=245 funct3=001 expected=ffffca9d actual=ffffca9d
+STORE: address=496 width=2 data=9ea7d53d
+PASS: Address=496 funct3=101 expected=0000d53d actual=0000d53d
+PASS: Address=496 funct3=001 expected=ffffd53d actual=ffffd53d
+STORE: address=316 width=2 data=654d8eca
+PASS: Address=316 funct3=101 expected=00008eca actual=00008eca
+PASS: Address=316 funct3=001 expected=ffff8eca actual=ffff8eca
+STORE: address=490 width=4 data=9cba0339
+PASS: Address=490 funct3=010 expected=9cba0339 actual=9cba0339
+STORE: address=761 width=4 data=f376cde6
+PASS: Address=761 funct3=010 expected=f376cde6 actual=f376cde6
+STORE: address=629 width=4 data=c9553792
+PASS: Address=629 funct3=010 expected=c9553792 actual=c9553792
+STORE: address=610 width=2 data=c2f60985
+PASS: Address=610 funct3=101 expected=00000985 actual=00000985
+PASS: Address=610 funct3=001 expected=00000985 actual=00000985
+STORE: address=513 width=2 data=a428dd48
+PASS: Address=513 funct3=101 expected=0000dd48 actual=0000dd48
+PASS: Address=513 funct3=001 expected=ffffdd48 actual=ffffdd48
+STORE: address=309 width=1 data=6302a4c6
+PASS: Address=309 funct3=100 expected=000000c6 actual=000000c6
+PASS: Address=309 funct3=000 expected=ffffffc6 actual=ffffffc6
+STORE: address=43 width=4 data=0e01841c
+PASS: Address=43 funct3=010 expected=0e01841c actual=0e01841c
+STORE: address=645 width=1 data=ce6c3d9c
+PASS: Address=645 funct3=100 expected=0000009c actual=0000009c
+PASS: Address=645 funct3=000 expected=ffffff9c actual=ffffff9c
+STORE: address=23 width=1 data=079fd00f
+PASS: Address=23 funct3=100 expected=0000000f actual=0000000f
+PASS: Address=23 funct3=000 expected=0000000f actual=0000000f
+
+
+======================================
+ SRAM FUNCTIONAL COVERAGE REPORT
+======================================
+
+OPERATION COVERAGE
+Read transactions  : 95
+Write transactions : 58
+Operation bins     : 2/2 (100%)
+
+ACCESS WIDTH COVERAGE
+Byte accesses      : 71
+Halfword accesses  : 42
+Word accesses      : 40
+Width bins         : 3/3 (100%)
+
+LOAD TYPE COVERAGE
+Signed loads       : 37
+Unsigned loads     : 38
+Load type bins     : 2/2 (100%)
+
+ALIGNMENT COVERAGE
+Aligned accesses   : 39
+Unaligned accesses : 43
+Alignment bins     : 2/2 (100%)
+
+ADDRESS COVERAGE
+Low addresses      : 3
+Middle addresses   : 94
+High addresses     : 56
+Address bins       : 3/3 (100%)
+
+RANDOMIZED COVERAGE
+Random transactions: 133
+
+SCOREBOARD RESULTS
+Total transactions : 153
+Read checks        : 95
+Passed checks      : 95
+Failed checks      : 0
+
+======================================
+ALL FUNCTIONAL COVERAGE TARGETS HIT!
+======================================

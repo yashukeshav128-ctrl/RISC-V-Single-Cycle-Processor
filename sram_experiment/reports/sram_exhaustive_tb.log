@@ -1,0 +1,31 @@
+/home/yashwanth/riscv_uvm_project/sram_experiment/rtl/sram_data_memory_controller.sv:135: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/yashwanth/riscv_uvm_project/sram_experiment/rtl/sram_data_memory_controller.sv:147: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/yashwanth/riscv_uvm_project/sram_experiment/rtl/sram_data_memory_controller.sv:194: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/yashwanth/riscv_uvm_project/sram_experiment/rtl/sram_data_memory_controller.sv:194: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/yashwanth/riscv_uvm_project/sram_experiment/rtl/sram_data_memory_controller.sv:194: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/yashwanth/riscv_uvm_project/sram_experiment/rtl/sram_data_memory_controller.sv:194: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+
+======================================
+ EXHAUSTIVE SRAM ADDRESS VERIFICATION
+======================================
+
+Testing pattern 1...
+Pattern 1 completed.
+
+Testing pattern 2...
+Pattern 2 completed.
+
+Testing pattern 3...
+Pattern 3 completed.
+
+Testing pattern 4...
+Pattern 4 completed.
+
+======================================
+ EXHAUSTIVE TEST SUMMARY
+======================================
+Expected checks: 4096
+Passed checks  : 4096
+Failed checks  : 0
+ALL EXHAUSTIVE TESTS PASSED
+======================================

@@ -1,0 +1,85 @@
+/home/yashwanth/riscv_uvm_project/rtl/instruction_memory.sv:9: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/yashwanth/riscv_uvm_project/rtl/instruction_memory.sv:9: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/yashwanth/riscv_uvm_project/rtl/instruction_memory.sv:9: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/yashwanth/riscv_uvm_project/rtl/instruction_decoder.sv:10: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/yashwanth/riscv_uvm_project/rtl/instruction_decoder.sv:10: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/yashwanth/riscv_uvm_project/rtl/instruction_decoder.sv:10: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/yashwanth/riscv_uvm_project/rtl/instruction_decoder.sv:10: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/yashwanth/riscv_uvm_project/rtl/instruction_decoder.sv:10: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/yashwanth/riscv_uvm_project/rtl/instruction_decoder.sv:10: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/yashwanth/riscv_uvm_project/rtl/immediate_generator.sv:8: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/yashwanth/riscv_uvm_project/rtl/immediate_generator.sv:8: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/yashwanth/riscv_uvm_project/rtl/immediate_generator.sv:8: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/yashwanth/riscv_uvm_project/rtl/immediate_generator.sv:8: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/yashwanth/riscv_uvm_project/rtl/immediate_generator.sv:8: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/yashwanth/riscv_uvm_project/rtl/immediate_generator.sv:8: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/yashwanth/riscv_uvm_project/rtl/immediate_generator.sv:8: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/yashwanth/riscv_uvm_project/rtl/immediate_generator.sv:8: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/yashwanth/riscv_uvm_project/rtl/immediate_generator.sv:8: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/yashwanth/riscv_uvm_project/rtl/immediate_generator.sv:8: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/yashwanth/riscv_uvm_project/rtl/immediate_generator.sv:8: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/yashwanth/riscv_uvm_project/rtl/immediate_generator.sv:8: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/yashwanth/riscv_uvm_project/rtl/immediate_generator.sv:8: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/yashwanth/riscv_uvm_project/rtl/immediate_generator.sv:8: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/yashwanth/riscv_uvm_project/sram_experiment/rtl/sram_data_memory_controller.sv:135: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/yashwanth/riscv_uvm_project/sram_experiment/rtl/sram_data_memory_controller.sv:147: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/yashwanth/riscv_uvm_project/sram_experiment/rtl/sram_data_memory_controller.sv:194: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/yashwanth/riscv_uvm_project/sram_experiment/rtl/sram_data_memory_controller.sv:194: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/yashwanth/riscv_uvm_project/sram_experiment/rtl/sram_data_memory_controller.sv:194: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/yashwanth/riscv_uvm_project/sram_experiment/rtl/sram_data_memory_controller.sv:194: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+
+======================================
+ SRAM INTERRUPTED WRITE RESET TEST
+======================================
+
+Waiting for initial SRAM initialization...
+PASS: CPU reached second byte of 32-bit SRAM store
+PASS: SRAM write operation is active
+PASS: First byte was written successfully
+PASS: Second byte has not yet been written
+PASS: Third byte is still zero
+PASS: Fourth byte is still zero
+
+Partial SRAM contents before reset:
+SRAM[256] = 78
+SRAM[257] = 00
+SRAM[258] = 00
+SRAM[259] = 00
+
+Applying reset during active SRAM write...
+PASS: First byte remains written
+PASS: Second byte completes on reset sampling edge
+PASS: Third byte was not written
+PASS: Fourth byte was not written
+PASS: CPU returned to INIT_REQ
+PASS: Controller returned to IDLE
+PASS: Program counter reset to zero
+
+Releasing reset...
+Waiting for SRAM initialization sweep...
+PASS: SRAM initialization completed after interrupted write
+PASS: Previously written first byte was cleared
+PASS: Partially written second byte was cleared
+PASS: Third byte remains cleared
+PASS: Fourth byte remains cleared
+PASS: Controller is idle after reinitialization
+
+Checking CPU execution after recovery...
+PASS: CPU resumed instruction execution
+PASS: Recovered base address calculation
+PASS: Recovered 32-bit source data
+PASS: Recovered SRAM load
+PASS: Recovered arithmetic operation
+PASS: Post-recovery SRAM byte 0
+PASS: Post-recovery SRAM byte 1
+PASS: Post-recovery SRAM byte 2
+PASS: Post-recovery SRAM byte 3
+
+======================================
+INTERRUPTED WRITE TEST SUMMARY
+======================================
+PASSED : 28
+FAILED : 0
+ALL INTERRUPTED WRITE TESTS PASSED!
+======================================
+

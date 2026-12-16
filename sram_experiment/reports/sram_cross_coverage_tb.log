@@ -1,0 +1,105 @@
+/home/yashwanth/riscv_uvm_project/sram_experiment/rtl/sram_data_memory_controller.sv:135: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/yashwanth/riscv_uvm_project/sram_experiment/rtl/sram_data_memory_controller.sv:147: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/yashwanth/riscv_uvm_project/sram_experiment/rtl/sram_data_memory_controller.sv:194: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/yashwanth/riscv_uvm_project/sram_experiment/rtl/sram_data_memory_controller.sv:194: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/yashwanth/riscv_uvm_project/sram_experiment/rtl/sram_data_memory_controller.sv:194: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/yashwanth/riscv_uvm_project/sram_experiment/rtl/sram_data_memory_controller.sv:194: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+
+==================================
+DIRECTED CROSS-COVERAGE TESTS
+==================================
+PASS: Address=20 F3=000 Data=ffffffa5
+PASS: Address=20 F3=100 Data=000000a5
+PASS: Address=40 F3=001 Data=ffffabcd
+PASS: Address=40 F3=101 Data=0000abcd
+PASS: Address=51 F3=001 Data=00001234
+PASS: Address=51 F3=101 Data=00001234
+PASS: Address=100 F3=010 Data=12345678
+PASS: Address=111 F3=010 Data=89abcdef
+
+==================================
+RANDOMIZED CROSS-COVERAGE TESTS
+==================================
+PASS: Address=376 F3=101 Data=0000d609
+PASS: Address=568 F3=100 Data=0000008d
+PASS: Address=225 F3=100 Data=00000001
+PASS: Address=712 F3=101 Data=0000cd3d
+PASS: Address=742 F3=010 Data=fcfde9f9
+PASS: Address=470 F3=101 Data=0000d2aa
+PASS: Address=363 F3=010 Data=0932d612
+PASS: Address=882 F3=010 Data=677696ce
+PASS: Address=470 F3=101 Data=0000495c
+PASS: Address=262 F3=101 Data=00002665
+PASS: Address=565 F3=100 Data=00000080
+PASS: Address=784 F3=101 Data=0000cc9d
+PASS: Address=226 F3=100 Data=0000000d
+PASS: Address=697 F3=100 Data=000000d5
+PASS: Address=439 F3=100 Data=0000001d
+PASS: Address=598 F3=101 Data=0000650a
+PASS: Address=282 F3=101 Data=0000bdf2
+PASS: Address=640 F3=010 Data=6c4b34d8
+PASS: Address=387 F3=010 Data=f5c50deb
+PASS: Address=822 F3=010 Data=d71513ae
+PASS: Address=608 F3=101 Data=00009a0b
+PASS: Address=733 F3=100 Data=0000004f
+PASS: Address=629 F3=100 Data=0000007e
+PASS: Address=881 F3=101 Data=00004bd9
+PASS: Address=655 F3=010 Data=cfa1559f
+PASS: Address=891 F3=010 Data=5bcd60b7
+PASS: Address=327 F3=100 Data=0000005b
+PASS: Address=300 F3=010 Data=68233ed0
+PASS: Address=311 F3=101 Data=00002f96
+PASS: Address=466 F3=101 Data=0000edc8
+PASS: Address=635 F3=100 Data=00000012
+PASS: Address=700 F3=100 Data=00000039
+PASS: Address=490 F3=101 Data=00002f85
+PASS: Address=676 F3=100 Data=00000049
+PASS: Address=608 F3=100 Data=00000058
+PASS: Address=394 F3=100 Data=0000009c
+PASS: Address=253 F3=010 Data=b9961773
+PASS: Address=264 F3=100 Data=000000b3
+PASS: Address=644 F3=100 Data=000000f7
+PASS: Address=514 F3=101 Data=0000db5a
+PASS: Address=524 F3=101 Data=00006cda
+PASS: Address=447 F3=100 Data=000000df
+PASS: Address=644 F3=010 Data=68740cd0
+PASS: Address=785 F3=101 Data=0000cf0e
+PASS: Address=411 F3=010 Data=7edf72fd
+PASS: Address=668 F3=101 Data=0000e94e
+PASS: Address=214 F3=100 Data=000000b6
+PASS: Address=717 F3=100 Data=000000b8
+PASS: Address=752 F3=010 Data=023f2c04
+PASS: Address=851 F3=100 Data=0000004d
+
+
+==========================================
+       SRAM CROSS COVERAGE REPORT
+==========================================
+
+OPERATION x WIDTH
+Write + Byte      : 21
+Write + Halfword  : 19
+Write + Word      : 15
+Read + Byte       : 22
+Read + Halfword   : 21
+Read + Word       : 15
+
+OPERATION x ALIGNMENT
+Write + Half aligned     : 15
+Write + Half unaligned   : 4
+Write + Word aligned     : 5
+Write + Word unaligned   : 10
+Read + Half aligned      : 16
+Read + Half unaligned    : 5
+Read + Word aligned      : 5
+Read + Word unaligned    : 10
+
+TRANSACTION SUMMARY
+Total transactions      : 113
+Read checks              : 58
+Randomized iterations    : 50
+Failed checks            : 0
+==========================================
+
+ALL DEFINED CROSS-COVERAGE BINS HIT!
+ALL CROSS-COVERAGE TESTS PASSED!

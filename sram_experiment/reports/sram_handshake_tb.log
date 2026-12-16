@@ -1,0 +1,34 @@
+/home/yashwanth/riscv_uvm_project/sram_experiment/rtl/sram_data_memory_controller.sv:135: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/yashwanth/riscv_uvm_project/sram_experiment/rtl/sram_data_memory_controller.sv:147: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/yashwanth/riscv_uvm_project/sram_experiment/rtl/sram_data_memory_controller.sv:194: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/yashwanth/riscv_uvm_project/sram_experiment/rtl/sram_data_memory_controller.sv:194: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/yashwanth/riscv_uvm_project/sram_experiment/rtl/sram_data_memory_controller.sv:194: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/yashwanth/riscv_uvm_project/sram_experiment/rtl/sram_data_memory_controller.sv:194: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+
+====================================
+ SRAM HANDSHAKE VERIFICATION
+====================================
+PASS: Ready is LOW while write is in progress
+PASS: Controller asserts ready after write
+PASS: First write completed correctly
+PASS: Ready remains HIGH while request is held
+PASS: Ready remains HIGH while request is held
+PASS: Ready remains HIGH while request is held
+PASS: Ready remains HIGH while request is held
+PASS: Ready remains HIGH while request is held
+PASS: Held request does not duplicate or corrupt write
+PASS: Ready returns LOW after request release
+PASS: Second consecutive write completed
+PASS: Read response contains correct data
+PASS: Ready is HIGH during read response
+PASS: Reset clears active controller response
+PASS: Controller returns to IDLE after reset
+PASS: New request succeeds after reset
+
+====================================
+ HANDSHAKE TEST SUMMARY
+====================================
+Passed: 16
+Failed: 0
+ALL HANDSHAKE TESTS PASSED
+====================================

@@ -1,0 +1,45 @@
+/home/yashwanth/riscv_uvm_project/sram_experiment/rtl/sram_data_memory_controller.sv:135: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/yashwanth/riscv_uvm_project/sram_experiment/rtl/sram_data_memory_controller.sv:147: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/yashwanth/riscv_uvm_project/sram_experiment/rtl/sram_data_memory_controller.sv:194: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/yashwanth/riscv_uvm_project/sram_experiment/rtl/sram_data_memory_controller.sv:194: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/yashwanth/riscv_uvm_project/sram_experiment/rtl/sram_data_memory_controller.sv:194: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/yashwanth/riscv_uvm_project/sram_experiment/rtl/sram_data_memory_controller.sv:194: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+
+TEST 1: FIRST MEMORY ADDRESS
+PASS: Read data verification
+
+TEST 2: LAST VALID BYTE
+PASS: Read data verification
+
+TEST 3: LAST VALID HALFWORD
+PASS: Read data verification
+
+TEST 4: LAST VALID WORD
+PASS: Read data verification
+
+TEST 5: INVALID HALFWORD BOUNDARY
+PASS: Read data verification
+
+TEST 6: INVALID WORD BOUNDARY
+PASS: Read data verification
+
+TEST 7: ADDRESS OUTSIDE MEMORY
+PASS: Read data verification
+
+TEST 8: INVALID FUNCT3
+PASS: Read data verification
+
+TEST 9: BACK-TO-BACK WIDTHS
+PASS: Read data verification
+PASS: Read data verification
+PASS: Read data verification
+
+====================================
+ SRAM CORNER-CASE TEST REPORT
+====================================
+Total tests  : 11
+Passed       : 11
+Failed       : 0
+====================================
+
+ALL CORNER-CASE TESTS PASSED!

@@ -1,0 +1,9 @@
+
+===== SRAM TEST STARTED =====
+TEST 1: Write A5 to address 0
+TEST 2 PASSED: Read A5
+TEST 3 PASSED: Read 3C from address 100
+TEST 4 PASSED: Address 1023
+TEST 5 PASSED: Output held while disabled
+
+===== SRAM TEST COMPLETED =====

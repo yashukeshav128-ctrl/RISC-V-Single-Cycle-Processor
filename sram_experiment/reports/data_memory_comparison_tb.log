@@ -1,0 +1,40 @@
+/home/yashwanth/riscv_uvm_project/sram_experiment/rtl/sram_data_memory_controller.sv:135: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/yashwanth/riscv_uvm_project/sram_experiment/rtl/sram_data_memory_controller.sv:147: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/yashwanth/riscv_uvm_project/sram_experiment/rtl/sram_data_memory_controller.sv:194: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/yashwanth/riscv_uvm_project/sram_experiment/rtl/sram_data_memory_controller.sv:194: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/yashwanth/riscv_uvm_project/sram_experiment/rtl/sram_data_memory_controller.sv:194: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/yashwanth/riscv_uvm_project/sram_experiment/rtl/sram_data_memory_controller.sv:194: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+
+======================================
+ ORIGINAL vs SRAM MEMORY COMPARISON
+======================================
+
+Initializing SRAM...
+SRAM initialization complete.
+PASS: SB + LB | Original=ffffffab SRAM=ffffffab
+PASS: LBU | Original=000000ab SRAM=000000ab
+PASS: SH + LH | Original=ffff80ab SRAM=ffff80ab
+PASS: LHU | Original=000080ab SRAM=000080ab
+PASS: SW + LW | Original=12345678 SRAM=12345678
+PASS: Negative LB | Original=fffffff5 SRAM=fffffff5
+PASS: Negative LH | Original=fffff123 SRAM=fffff123
+PASS: Unaligned LW | Original=aabbccdd SRAM=aabbccdd
+PASS: Address zero | Original=cafebabe SRAM=cafebabe
+PASS: Middle memory | Original=deadbeef SRAM=deadbeef
+PASS: Last valid word | Original=87654321 SRAM=87654321
+PASS: Last valid byte | Original=0000007e SRAM=0000007e
+PASS: Invalid word boundary | Original=00000000 SRAM=00000000
+PASS: Invalid halfword boundary | Original=00000000 SRAM=00000000
+PASS: Address 1024 rejection | Original=00000000 SRAM=00000000
+PASS: High address rejection | Original=00000000 SRAM=00000000
+PASS: SB neighbouring-byte preservation | Original=1122aa44 SRAM=1122aa44
+PASS: SH neighbouring-byte preservation | Original=bbccaa44 SRAM=bbccaa44
+PASS: Invalid store protection | Original=0000007e SRAM=0000007e
+
+======================================
+ COMPARISON TEST SUMMARY
+======================================
+Passed: 19
+Failed: 0
+ALL COMPARISON TESTS PASSED
+======================================

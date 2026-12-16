@@ -1,0 +1,60 @@
+/home/yashwanth/riscv_uvm_project/sram_experiment/rtl/sram_data_memory_controller.sv:135: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/yashwanth/riscv_uvm_project/sram_experiment/rtl/sram_data_memory_controller.sv:147: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/yashwanth/riscv_uvm_project/sram_experiment/rtl/sram_data_memory_controller.sv:194: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/yashwanth/riscv_uvm_project/sram_experiment/rtl/sram_data_memory_controller.sv:194: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/yashwanth/riscv_uvm_project/sram_experiment/rtl/sram_data_memory_controller.sv:194: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/yashwanth/riscv_uvm_project/sram_experiment/rtl/sram_data_memory_controller.sv:194: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+
+TEST 1: RESET WHILE IDLE
+PASS: Controller remains IDLE
+PASS: Ready remains low
+
+TEST 2: RESET DURING READ_ISSUE
+
+Requesting reset during controller state 1
+PASS: Target controller state reached
+PASS: ler returned to IDLE after reset
+PASS: Ready is low after reset
+PASS: Controller returned to IDLE
+PASS: Read data matches expected value
+PASS: Controller returned to IDLE
+
+TEST 3: RESET DURING READ_CAPTURE
+
+Requesting reset during controller state 2
+PASS: Target controller state reached
+PASS: ler returned to IDLE after reset
+PASS: Ready is low after reset
+PASS: Controller returned to IDLE
+PASS: Read data matches expected value
+PASS: Controller returned to IDLE
+
+TEST 4: RESET DURING WRITE_ISSUE
+
+Requesting reset during controller state 3
+PASS: Target controller state reached
+PASS: ler returned to IDLE after reset
+PASS: Ready is low after reset
+PASS: Controller returned to IDLE
+PASS: Read data matches expected value
+PASS: Controller returned to IDLE
+
+TEST 5: RESET DURING RESPONSE
+
+Requesting reset during controller state 4
+PASS: Target controller state reached
+PASS: ler returned to IDLE after reset
+PASS: Ready is low after reset
+PASS: Controller returned to IDLE
+PASS: Read data matches expected value
+PASS: Controller returned to IDLE
+
+======================================
+ SRAM RESET-STRESS TEST REPORT
+======================================
+Total checks : 26
+Passed       : 26
+Failed       : 0
+======================================
+
+ALL RESET-STRESS TESTS PASSED!

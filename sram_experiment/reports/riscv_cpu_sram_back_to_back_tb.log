@@ -1,0 +1,90 @@
+/home/yashwanth/riscv_uvm_project/rtl/instruction_memory.sv:9: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/yashwanth/riscv_uvm_project/rtl/instruction_memory.sv:9: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/yashwanth/riscv_uvm_project/rtl/instruction_memory.sv:9: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/yashwanth/riscv_uvm_project/rtl/instruction_decoder.sv:10: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/yashwanth/riscv_uvm_project/rtl/instruction_decoder.sv:10: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/yashwanth/riscv_uvm_project/rtl/instruction_decoder.sv:10: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/yashwanth/riscv_uvm_project/rtl/instruction_decoder.sv:10: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/yashwanth/riscv_uvm_project/rtl/instruction_decoder.sv:10: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/yashwanth/riscv_uvm_project/rtl/instruction_decoder.sv:10: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/yashwanth/riscv_uvm_project/rtl/immediate_generator.sv:8: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/yashwanth/riscv_uvm_project/rtl/immediate_generator.sv:8: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/yashwanth/riscv_uvm_project/rtl/immediate_generator.sv:8: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/yashwanth/riscv_uvm_project/rtl/immediate_generator.sv:8: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/yashwanth/riscv_uvm_project/rtl/immediate_generator.sv:8: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/yashwanth/riscv_uvm_project/rtl/immediate_generator.sv:8: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/yashwanth/riscv_uvm_project/rtl/immediate_generator.sv:8: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/yashwanth/riscv_uvm_project/rtl/immediate_generator.sv:8: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/yashwanth/riscv_uvm_project/rtl/immediate_generator.sv:8: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/yashwanth/riscv_uvm_project/rtl/immediate_generator.sv:8: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/yashwanth/riscv_uvm_project/rtl/immediate_generator.sv:8: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/yashwanth/riscv_uvm_project/rtl/immediate_generator.sv:8: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/yashwanth/riscv_uvm_project/rtl/immediate_generator.sv:8: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/yashwanth/riscv_uvm_project/rtl/immediate_generator.sv:8: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/yashwanth/riscv_uvm_project/sram_experiment/rtl/sram_data_memory_controller.sv:135: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/yashwanth/riscv_uvm_project/sram_experiment/rtl/sram_data_memory_controller.sv:147: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/yashwanth/riscv_uvm_project/sram_experiment/rtl/sram_data_memory_controller.sv:194: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/yashwanth/riscv_uvm_project/sram_experiment/rtl/sram_data_memory_controller.sv:194: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/yashwanth/riscv_uvm_project/sram_experiment/rtl/sram_data_memory_controller.sv:194: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/yashwanth/riscv_uvm_project/sram_experiment/rtl/sram_data_memory_controller.sv:194: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+
+======================================
+ BACK-TO-BACK SRAM TRANSACTION TEST
+======================================
+
+Waiting for SRAM initialization...
+MEM TRANSACTION 1: PC=0000000c INSTR=0020a023
+MEM TRANSACTION 2: PC=00000010 INSTR=0030a223
+MEM TRANSACTION 3: PC=00000014 INSTR=0000a203
+MEM TRANSACTION 4: PC=00000018 INSTR=0040a283
+MEM TRANSACTION 5: PC=0000001c INSTR=00308423
+MEM TRANSACTION 6: PC=00000020 INSTR=0080c303
+MEM TRANSACTION 7: PC=00000024 INSTR=00209523
+MEM TRANSACTION 8: PC=00000028 INSTR=00a0d383
+MEM TRANSACTION 9: PC=0000002c INSTR=0030a623
+MEM TRANSACTION 10: PC=00000030 INSTR=00c0a403
+PASS: CPU completed back-to-back memory program
+
+REGISTER VERIFICATION:
+PASS: Base address x1
+PASS: Source register x2
+PASS: Source register x3
+PASS: First consecutive word load
+PASS: Second consecutive word load
+PASS: Byte store and unsigned byte load
+PASS: Halfword store and unsigned halfword load
+PASS: Final consecutive word load
+
+SRAM BYTE VERIFICATION:
+PASS: SRAM byte 256
+PASS: SRAM byte 257
+PASS: SRAM byte 258
+PASS: SRAM byte 259
+PASS: SRAM byte 260
+PASS: SRAM byte 261
+PASS: SRAM byte 262
+PASS: SRAM byte 263
+PASS: SRAM byte 264
+PASS: SRAM byte 265
+PASS: SRAM byte 266
+PASS: SRAM byte 267
+PASS: SRAM byte 268
+PASS: SRAM byte 269
+PASS: SRAM byte 270
+PASS: SRAM byte 271
+
+TRANSACTION MONITOR:
+Transactions detected : 10
+PC stall cycles       : 45
+PASS: Exactly 10 memory transactions detected
+PASS: Memory wait-state stalls detected
+PASS: Controller returned to IDLE after response release
+
+======================================
+BACK-TO-BACK TEST SUMMARY
+======================================
+PASSED : 28
+FAILED : 0
+ALL BACK-TO-BACK TESTS PASSED!
+======================================
+

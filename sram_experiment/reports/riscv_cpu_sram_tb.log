@@ -1,0 +1,61 @@
+/home/yashwanth/riscv_uvm_project/rtl/instruction_memory.sv:9: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/yashwanth/riscv_uvm_project/rtl/instruction_memory.sv:9: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/yashwanth/riscv_uvm_project/rtl/instruction_memory.sv:9: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/yashwanth/riscv_uvm_project/rtl/instruction_decoder.sv:10: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/yashwanth/riscv_uvm_project/rtl/instruction_decoder.sv:10: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/yashwanth/riscv_uvm_project/rtl/instruction_decoder.sv:10: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/yashwanth/riscv_uvm_project/rtl/instruction_decoder.sv:10: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/yashwanth/riscv_uvm_project/rtl/instruction_decoder.sv:10: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/yashwanth/riscv_uvm_project/rtl/instruction_decoder.sv:10: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/yashwanth/riscv_uvm_project/rtl/immediate_generator.sv:8: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/yashwanth/riscv_uvm_project/rtl/immediate_generator.sv:8: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/yashwanth/riscv_uvm_project/rtl/immediate_generator.sv:8: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/yashwanth/riscv_uvm_project/rtl/immediate_generator.sv:8: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/yashwanth/riscv_uvm_project/rtl/immediate_generator.sv:8: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/yashwanth/riscv_uvm_project/rtl/immediate_generator.sv:8: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/yashwanth/riscv_uvm_project/rtl/immediate_generator.sv:8: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/yashwanth/riscv_uvm_project/rtl/immediate_generator.sv:8: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/yashwanth/riscv_uvm_project/rtl/immediate_generator.sv:8: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/yashwanth/riscv_uvm_project/rtl/immediate_generator.sv:8: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/yashwanth/riscv_uvm_project/rtl/immediate_generator.sv:8: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/yashwanth/riscv_uvm_project/rtl/immediate_generator.sv:8: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/yashwanth/riscv_uvm_project/rtl/immediate_generator.sv:8: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/yashwanth/riscv_uvm_project/rtl/immediate_generator.sv:8: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/yashwanth/riscv_uvm_project/sram_experiment/rtl/sram_data_memory_controller.sv:135: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/yashwanth/riscv_uvm_project/sram_experiment/rtl/sram_data_memory_controller.sv:147: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/yashwanth/riscv_uvm_project/sram_experiment/rtl/sram_data_memory_controller.sv:194: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/yashwanth/riscv_uvm_project/sram_experiment/rtl/sram_data_memory_controller.sv:194: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/yashwanth/riscv_uvm_project/sram_experiment/rtl/sram_data_memory_controller.sv:194: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/yashwanth/riscv_uvm_project/sram_experiment/rtl/sram_data_memory_controller.sv:194: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+
+========================================
+ SRAM-INTEGRATED RISC-V CPU TEST
+========================================
+
+------------ REGISTER TESTS ------------
+PASS: ADDI | x1 = 0000005a
+PASS: ADDI address | x2 = 00000100
+PASS: LBU after SB | x3 = 0000005a
+PASS: ADDI | x4 = 00000123
+PASS: LHU after SH | x5 = 00000123
+PASS: LW after SW | x6 = 00000123
+PASS: ADDI | x7 = 00000001
+PASS: BEQ branch | x8 = 0000002a
+PASS: JAL return address | x9 = 00000038
+PASS: JAL skipped instruction | x10 = 00000000
+PASS: Instruction after JAL | x11 = 0000000b
+PASS: ADDI negative immediate | x12 = ffffff80
+PASS: LB signed extension | x13 = ffffff80
+PASS: LBU zero extension | x14 = 00000080
+
+------------ PC TEST ------------
+PASS: CPU program counter progressed: 00004c1c
+
+========================================
+ SRAM CPU TEST SUMMARY
+========================================
+PASSED : 15
+FAILED : 0
+
+ALL SRAM CPU TESTS PASSED!
+========================================

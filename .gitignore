@@ -20,3 +20,7 @@ obj_cpu_uvm/
 # Temporary files
 *.tmp
 *.bak
+
+# Keep project verification and physical-design logs
+!sram_experiment/reports/*.log
+!physical_design/logs/*.log

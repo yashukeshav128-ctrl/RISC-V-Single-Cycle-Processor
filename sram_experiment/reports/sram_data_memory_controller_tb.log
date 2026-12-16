@@ -1,0 +1,62 @@
+/home/yashwanth/riscv_uvm_project/sram_experiment/rtl/sram_data_memory_controller.sv:135: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/yashwanth/riscv_uvm_project/sram_experiment/rtl/sram_data_memory_controller.sv:147: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/yashwanth/riscv_uvm_project/sram_experiment/rtl/sram_data_memory_controller.sv:194: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/yashwanth/riscv_uvm_project/sram_experiment/rtl/sram_data_memory_controller.sv:194: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/yashwanth/riscv_uvm_project/sram_experiment/rtl/sram_data_memory_controller.sv:194: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/yashwanth/riscv_uvm_project/sram_experiment/rtl/sram_data_memory_controller.sv:194: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+
+====================================
+ SRAM DATA MEMORY CONTROLLER TEST
+====================================
+PASS: SB + LBU | Result = 000000a5
+PASS: SH + LHU | Result = 000080ab
+PASS: SW Byte 0 | Address = 30 | Data = 78
+PASS: SW Byte 1 | Address = 31 | Data = 56
+PASS: SW Byte 2 | Address = 32 | Data = 34
+PASS: SW Byte 3 | Address = 33 | Data = 12
+PASS: SW + LW | Result = 12345678
+PASS: LB sign extension | Result = ffffffab
+PASS: LH sign extension | Result = ffff80ab
+PASS: Little-endian LW | Result = 12345678
+PASS: Last valid byte | Result = 0000007e
+PASS: Invalid LW boundary | Result = 00000000
+PASS: Invalid SW must not modify SRAM | Address = 1023 | Data = 7e
+PASS: Invalid load operation | Result = 00000000
+PASS: Consecutive request - Address 100 | Result = 000000aa
+PASS: Consecutive request - Address 101 | Result = 000000bb
+PASS: SB preserves neighbouring bytes | Result = 1122aa44
+PASS: SH preserves neighbouring bytes | Result = bbccaa44
+PASS: SW updates all four bytes | Result = deadbeef
+PASS: Reset while IDLE preserves SRAM data | Result = cafebabe
+PASS: Reset during READ returns controller to IDLE
+PASS: Active reset preserves SRAM contents | Result = cafebabe
+PASS: Address zero access | Result = 000000ab
+PASS: Unaligned word access at address 1 | Result = 12345678
+PASS: Middle memory access | Result = aabbccdd
+PASS: Last valid word access | Result = 87654321
+PASS: Invalid address 1024 read | Result = 00000000
+PASS: Invalid write must preserve address zero | Address = 0 | Data = ab
+PASS: Reject address 0x00000400 | Result = 00000000
+PASS: Invalid 0x400 write protection | Address = 0 | Data = ab
+PASS: Reject address 0x00000800 | Result = 00000000
+PASS: Invalid 0x800 write protection | Address = 0 | Data = ab
+PASS: Reject address 0x80000000 | Result = 00000000
+PASS: Invalid high-bit write protection | Address = 0 | Data = ab
+PASS: Reset during SW - Byte 0 | Address = 200 | Data = dd
+PASS: Reset during SW - Byte 1 | Address = 201 | Data = cc
+PASS: Reset during SW - Byte 2 preserved | Address = 202 | Data = 22
+PASS: Reset during SW - Byte 3 preserved | Address = 203 | Data = 11
+PASS: Request latching - Byte 0 | Address = 400 | Data = d4
+PASS: Request latching - Byte 1 | Address = 401 | Data = c3
+PASS: Request latching - Byte 2 | Address = 402 | Data = b2
+PASS: Request latching - Byte 3 | Address = 403 | Data = a1
+PASS: Request latching - Original address protection | Address = 500 | Data = 5a
+
+====================================
+ TEST SUMMARY
+====================================
+Passed: 43
+Failed: 0
+ALL CONTROLLER TESTS PASSED
+====================================
+

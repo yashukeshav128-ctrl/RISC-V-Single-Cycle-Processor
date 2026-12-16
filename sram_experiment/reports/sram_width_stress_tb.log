@@ -1,0 +1,30 @@
+/home/yashwanth/riscv_uvm_project/sram_experiment/rtl/sram_data_memory_controller.sv:135: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/yashwanth/riscv_uvm_project/sram_experiment/rtl/sram_data_memory_controller.sv:147: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/yashwanth/riscv_uvm_project/sram_experiment/rtl/sram_data_memory_controller.sv:194: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/yashwanth/riscv_uvm_project/sram_experiment/rtl/sram_data_memory_controller.sv:194: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/yashwanth/riscv_uvm_project/sram_experiment/rtl/sram_data_memory_controller.sv:194: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/yashwanth/riscv_uvm_project/sram_experiment/rtl/sram_data_memory_controller.sv:194: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+
+====================================
+ HALFWORD AND WORD STRESS TEST
+====================================
+
+Initializing SRAM...
+SRAM initialization completed.
+
+Testing all valid halfword addresses...
+
+Testing all valid word addresses...
+
+Testing invalid halfword boundary...
+
+Testing invalid word boundaries...
+
+====================================
+ WIDTH STRESS TEST SUMMARY
+====================================
+Expected checks: 2048
+Passed: 2048
+Failed: 0
+ALL WIDTH STRESS TESTS PASSED
+====================================

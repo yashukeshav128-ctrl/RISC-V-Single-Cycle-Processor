@@ -1,0 +1,101 @@
+/home/yashwanth/riscv_uvm_project/rtl/instruction_memory.sv:9: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/yashwanth/riscv_uvm_project/rtl/instruction_memory.sv:9: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/yashwanth/riscv_uvm_project/rtl/instruction_memory.sv:9: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/yashwanth/riscv_uvm_project/rtl/instruction_decoder.sv:10: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/yashwanth/riscv_uvm_project/rtl/instruction_decoder.sv:10: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/yashwanth/riscv_uvm_project/rtl/instruction_decoder.sv:10: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/yashwanth/riscv_uvm_project/rtl/instruction_decoder.sv:10: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/yashwanth/riscv_uvm_project/rtl/instruction_decoder.sv:10: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/yashwanth/riscv_uvm_project/rtl/instruction_decoder.sv:10: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/yashwanth/riscv_uvm_project/rtl/immediate_generator.sv:8: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/yashwanth/riscv_uvm_project/rtl/immediate_generator.sv:8: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/yashwanth/riscv_uvm_project/rtl/immediate_generator.sv:8: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/yashwanth/riscv_uvm_project/rtl/immediate_generator.sv:8: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/yashwanth/riscv_uvm_project/rtl/immediate_generator.sv:8: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/yashwanth/riscv_uvm_project/rtl/immediate_generator.sv:8: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/yashwanth/riscv_uvm_project/rtl/immediate_generator.sv:8: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/yashwanth/riscv_uvm_project/rtl/immediate_generator.sv:8: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/yashwanth/riscv_uvm_project/rtl/immediate_generator.sv:8: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/yashwanth/riscv_uvm_project/rtl/immediate_generator.sv:8: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/yashwanth/riscv_uvm_project/rtl/immediate_generator.sv:8: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/yashwanth/riscv_uvm_project/rtl/immediate_generator.sv:8: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/yashwanth/riscv_uvm_project/rtl/immediate_generator.sv:8: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/yashwanth/riscv_uvm_project/rtl/immediate_generator.sv:8: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/yashwanth/riscv_uvm_project/sram_experiment/rtl/sram_data_memory_controller.sv:135: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/yashwanth/riscv_uvm_project/sram_experiment/rtl/sram_data_memory_controller.sv:147: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/yashwanth/riscv_uvm_project/sram_experiment/rtl/sram_data_memory_controller.sv:194: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/yashwanth/riscv_uvm_project/sram_experiment/rtl/sram_data_memory_controller.sv:194: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/yashwanth/riscv_uvm_project/sram_experiment/rtl/sram_data_memory_controller.sv:194: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+/home/yashwanth/riscv_uvm_project/sram_experiment/rtl/sram_data_memory_controller.sv:194: sorry: constant selects in always_* processes are not currently supported (all bits will be included).
+
+======================================
+ RANDOMIZED SRAM VERIFICATION
+======================================
+
+Generating randomized memory operations...
+
+OP 0: TYPE=0 ADDRESS=257 DATA=00000121 EXPECTED=00000021
+OP 1: TYPE=2 ADDRESS=266 DATA=fffffb1f EXPECTED=fffffb1f
+OP 2: TYPE=1 ADDRESS=272 DATA=fffffb2c EXPECTED=0000fb2c
+OP 3: TYPE=1 ADDRESS=282 DATA=0000006d EXPECTED=0000006d
+OP 4: TYPE=2 ADDRESS=291 DATA=0000076d EXPECTED=0000076d
+OP 5: TYPE=0 ADDRESS=297 DATA=fffffe33 EXPECTED=00000033
+OP 6: TYPE=0 ADDRESS=304 DATA=0000072a EXPECTED=0000002a
+OP 7: TYPE=1 ADDRESS=315 DATA=0000047e EXPECTED=0000047e
+OP 8: TYPE=2 ADDRESS=321 DATA=ffffff40 EXPECTED=ffffff40
+OP 9: TYPE=0 ADDRESS=328 DATA=fffffde8 EXPECTED=000000e8
+OP 10: TYPE=0 ADDRESS=338 DATA=fffffb1e EXPECTED=0000001e
+OP 11: TYPE=0 ADDRESS=347 DATA=00000106 EXPECTED=00000006
+OP 12: TYPE=0 ADDRESS=352 DATA=fffffcb2 EXPECTED=000000b2
+OP 13: TYPE=1 ADDRESS=362 DATA=fffffa9a EXPECTED=0000fa9a
+OP 14: TYPE=1 ADDRESS=369 DATA=fffff811 EXPECTED=0000f811
+OP 15: TYPE=1 ADDRESS=378 DATA=fffffe7c EXPECTED=0000fe7c
+OP 16: TYPE=2 ADDRESS=384 DATA=fffffe57 EXPECTED=fffffe57
+OP 17: TYPE=1 ADDRESS=394 DATA=00000452 EXPECTED=00000452
+OP 18: TYPE=2 ADDRESS=401 DATA=000003c2 EXPECTED=000003c2
+OP 19: TYPE=2 ADDRESS=411 DATA=000005b0 EXPECTED=000005b0
+
+Total randomized operations: 20
+Expected memory transactions: 40
+
+Waiting for SRAM initialization and execution...
+
+PASS: CPU completed randomized program
+PASS: SRAM controller returned to IDLE
+
+RANDOMIZED REGISTER VERIFICATION:
+PASS: Random operation 0: x3 expected=00000021 actual=00000021
+PASS: Random operation 1: x4 expected=fffffb1f actual=fffffb1f
+PASS: Random operation 2: x5 expected=0000fb2c actual=0000fb2c
+PASS: Random operation 3: x6 expected=0000006d actual=0000006d
+PASS: Random operation 4: x7 expected=0000076d actual=0000076d
+PASS: Random operation 5: x8 expected=00000033 actual=00000033
+PASS: Random operation 6: x9 expected=0000002a actual=0000002a
+PASS: Random operation 7: x10 expected=0000047e actual=0000047e
+PASS: Random operation 8: x11 expected=ffffff40 actual=ffffff40
+PASS: Random operation 9: x12 expected=000000e8 actual=000000e8
+PASS: Random operation 10: x13 expected=0000001e actual=0000001e
+PASS: Random operation 11: x14 expected=00000006 actual=00000006
+PASS: Random operation 12: x15 expected=000000b2 actual=000000b2
+PASS: Random operation 13: x16 expected=0000fa9a actual=0000fa9a
+PASS: Random operation 14: x17 expected=0000f811 actual=0000f811
+PASS: Random operation 15: x18 expected=0000fe7c actual=0000fe7c
+PASS: Random operation 16: x19 expected=fffffe57 actual=fffffe57
+PASS: Random operation 17: x20 expected=00000452 actual=00000452
+PASS: Random operation 18: x21 expected=000003c2 actual=000003c2
+PASS: Random operation 19: x22 expected=000005b0 actual=000005b0
+
+TRANSACTION VERIFICATION:
+Transactions detected: 40
+PASS: Exactly 40 memory transactions detected
+PASS: No illegal instruction detected
+PASS: CPU remains in execution state
+
+======================================
+ RANDOMIZED SRAM TEST SUMMARY
+======================================
+PASSED : 25
+FAILED : 0
+ALL RANDOMIZED SRAM TESTS PASSED!
+======================================
+
